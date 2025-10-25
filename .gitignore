@@ -1,0 +1,20 @@
+# Arduino/ESP32 build files
+*.o
+*.a
+*.bin
+*.elf
+*.map
+
+# IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Build directories
+build/
+*.tmp
+
